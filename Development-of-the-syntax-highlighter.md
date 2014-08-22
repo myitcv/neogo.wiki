@@ -14,4 +14,4 @@
 * Do not require a write to a temp file
 * Diff-based parsing
 * More efficient in the clearing of matches as required
-* Use [`matchaddpos()`](http://vimhelp.appspot.com/eval.txt.html#matchaddpos%28%29) or similar for registering matches, again in a differential manner
+* Use [`matchaddpos()`](http://vimhelp.appspot.com/eval.txt.html#matchaddpos%28%29) or similar for registering matches, again in a differential manner - first needs to be merged into Neovim
