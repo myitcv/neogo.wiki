@@ -10,8 +10,8 @@
 
 ## Future implementation
 
-* Might have the buffer contents (or at least a diff) pushed, instead of requiring the additional call to `Buffer.GetSlice`
-* Might not require a write to a temp file
-* Might do diff-based parsing
-* Will be more efficient in the clearing of matches as required
-* Will hopefully use [`matchaddpos()`](http://vimhelp.appspot.com/eval.txt.html#matchaddpos%28%29) or similar for registering matches, again in a differential manner
+* Have the buffer contents (or at least a diff) pushed, instead of requiring the additional call to `Buffer.GetSlice`
+* Do not require a write to a temp file
+* Diff-based parsing
+* More efficient in the clearing of matches as required
+* Use [`matchaddpos()`](http://vimhelp.appspot.com/eval.txt.html#matchaddpos%28%29) or similar for registering matches, again in a differential manner
