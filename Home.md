@@ -1,1 +1,1 @@
-* [-] Test
+`neovim-go` wiki
