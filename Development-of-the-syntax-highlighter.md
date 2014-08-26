@@ -6,10 +6,8 @@
 * Parses the entire temp file into an AST
 * Walk the AST to generate syntax highlights positions, a quad of `{type, line, col, len}`
 * Calculate which positions to keep, which to add and which to delete
-* To add a new syntax highlight position, make a call to [`Client.Eval`](http://godoc.org/github.com/myitcv/neovim#Client.Eval) with `matchadd('<TYPE>', '\%<LINE>l\%<COL>c\_.\{<LEN>\}')` taking values from the position quad
-* To remove a syntax highlight position, 
-* Uses a number of massive line and column-based patterns, e.g. `match Keyword /\%5l\%1c.\{4\}\|\%3l\%1c.\{4\}/`
-* Uses [`Client.Command`](http://godoc.org/github.com/myitcv/neovim#Client.Command) to set matches each iteration
+* To add a new syntax highlight position, make a call to [`Client.Eval`](http://godoc.org/github.com/myitcv/neovim#Client.Eval) with `matchadd('<TYPE>', '\%<LINE>l\%<COL>c\_.\{<LEN>\}')` taking values from the position quad, storing the resulting `id`
+* To remove a syntax highlight position, make a call to [`Client.Eval`](http://godoc.org/github.com/myitcv/neovim#Client.Eval) with `matchdelete(ID)` taking the stored `id` from the earlier call to `matchadd()`
 
 ## Future implementation
 
